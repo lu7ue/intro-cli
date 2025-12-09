@@ -1,0 +1,20 @@
+{
+  "name": "luyue",
+  "version": "1.0.1",
+  "description": "Personal CLI business card for Luyue Zhang",
+  "main": "index.js",
+  "bin": {
+    "luyue": "cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js"
+  },
+  "keywords": ["cli", "business card", "npx", "profile"],
+  "author": "Luyue Zhang <luyuez106@outlook.com>",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "boxen": "^5.1.2",
+    "chalk": "^4.1.2"
+  }
+}
